@@ -1,4 +1,5 @@
-Welcome to the stella-libretro wiki!
+Welcome to the stella-libretro wiki! If any of this info is wrong then please fix it. I'm only writing this because no-one else bothered to.
+
 # What is stella-libretro?
 Stella is an emulator for the Atari 2600, letting you play Atari's classic 80's home video games once again. libretro is a version that has been ported to run on the Raspberry Pi with RetroPie installed.
 
